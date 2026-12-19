@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0b0d">
+<title>KI-Bingo</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body class="handy">
+<main id="beitritt" hidden>
+  <h1>KI-Bingo</h1>
+  <p>Poste Floskeln, die nach KI klingen, und entscheide, was schlimmer ist.</p>
+  <form id="formular">
+    <label for="name">Spielname</label>
+    <input id="name" maxlength="16" autocomplete="off" enterkeyhint="go">
+    <button class="rot">Mitmachen</button>
+  </form>
+  <p class="leise">Auf dem Beamer steht nur dieser Name. Nimm nicht deinen echten.</p>
+</main>
+
+<div id="spiel" hidden>
+  <nav id="reiter"><button data-r="vergleich">Vergleichen</button><button data-r="posten">Posten</button></nav>
+  <section id="vergleich">
+    <div id="duell"><h2>Was ist mehr KI-Slop?</h2><button class="seite"></button><button class="seite"></button><button id="gleich" hidden>Ist dasselbe</button></div>
+    <div id="warten" hidden><p></p><button class="rot" hidden>Floskel posten</button></div>
+  </section>
+  <section id="posten" hidden>
+    <div id="zaehler"><strong></strong><div id="felder" aria-hidden="true"></div><p></p></div>
+    <form id="neu">
+      <label for="floskel">Welche Floskel schreibt jede KI?</label>
+      <textarea id="floskel" maxlength="60" enterkeyhint="send"></textarea>
+      <button class="rot">Posten</button>
+    </form>
+    <p id="zu" hidden></p>
+    <div id="antwort" aria-live="polite" hidden><p></p><button hidden>Weiter vergleichen</button></div>
+    <h2>Deine Slops</h2>
+    <ul id="eigene"></ul>
+  </section>
+  <section id="ende" hidden><h1></h1><p></p><h2>Deine Slops</h2><ul></ul></section>
+</div>
+<script type="module" src="handy.js"></script>
+</body>
+</html>

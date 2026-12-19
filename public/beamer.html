@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KI-Bingo, Beamer</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body class="beamer">
+<div id="bild">
+  <header><h1>KI-Bingo</h1><p>Was ist mehr KI-Slop?</p></header>
+  <section id="top"><h2>Top-Slop <b id="phase"></b><small>gewonnene Vergleiche</small></h2><div id="liste"></div>
+    <div id="einladung"><div class="qr"></div><div><strong>Mitmachen</strong><span class="adresse"></span></div></div></section>
+  <section id="trend"><h2>Trending <small>neue Floskeln</small></h2><ol></ol></section>
+  <section id="meister"><h2>Slop-Meister</h2><ol></ol></section>
+  <div id="mit"><div class="qr"></div><span id="dabei"></span></div>
+  <div id="karte" hidden><ol></ol></div>
+</div>
+<div id="meldung" hidden><span></span><button>Rückgängig</button></div>
+<footer id="leitung" hidden>
+  <button data-a="schliessen">Posten schließen</button><button data-a="oeffnen">Posten wieder öffnen</button><button data-a="ende">Ergebnis zeigen</button><button id="wechsel">Karte zeigen</button><button data-a="liste">Karte speichern</button><button data-a="neu">Neu beginnen</button><button id="voll">Vollbild</button>
+</footer>
+<script type="module" src="beamer.js"></script>
+</body>
+</html>
